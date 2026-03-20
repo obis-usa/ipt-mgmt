@@ -27,13 +27,13 @@ Sometimes new extensions are released for the IPT. To update the extensions, fol
 4. Confirm
 5. If necessary, republish all data?
 
-## Defining roles for IPT management
+## Defining roles for OBIS-USA IPT management
 
 The roles for managing the IPT include:
 * IPT Node Manager - The data manager who publishes data, provides support to individual data managers on publishing, ensures community awareness.
 * IPT IT support - The support staff who help with technical issues related to the IPT (eg. updating IPT, moving backend around, etc.)
 
-## Common activities the IPT Node Manager does for each dataset
+## Common activities the OBIS-USA IPT Node Manager does for each dataset
 
 * Register datasets with OBIS
 * Register datasets with GBIF
@@ -44,3 +44,11 @@ The roles for managing the IPT include:
 
 * Log an issue at https://github.com/ioos/bio_data_guide/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22data%20help%22.
 
+## Cleaning out datasets on the OBIS-USA IPT
+
+In some cases there are datasets that were built for testing and demonstration purposes. On a yearly(?) basis, those datasets should be cleared out as to not confuse users. 
+
+To delete a dataset: 
+1. Browse to the IPT overview page for the dataset.
+2. Click the **Delete** red button.
+3. It will ask you to confirm your selection.
