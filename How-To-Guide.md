@@ -5,7 +5,7 @@
 
 ## Background on the OBIS-USA IPT Installation
 
-The OBIS-USA IPT is installed and ran at GBIF. Somewhere in Denmark, maybe.
+The OBIS-USA IPT was installed originally at the U.S. Geological Survey (USGS) under the National Biological Information Infrastructure (NBII) program and then the Science Analytics and Synthesis program. In 2022, the OBIS-USA IPT was moved to being hosted on GBIF infrastructure (along with the GBIF-US IPT) which is located in Copenhagen, Denmark.
 
 ## Updating the OBIS-USA IPT
 
@@ -18,7 +18,7 @@ GBIF will automatically update the IPT to the most recent version. If this is no
 
 ## Updating the OBIS-USA IPT Extensions
 
-Sometimes new extensions are released for the IPT. To update the extensions, follow the step-by-step guide below.
+Darwin Core consists of a [core set of terms](https://dwc.tdwg.org/terms/) as well as a [set of extensions](https://rs.gbif.org/extensions.html) to augment the core. The Darwin Core standard and its extensions is maintained by [TDWG (the Taxonomic Databases Working Group)](https://www.tdwg.org/) which is a vibrant, active community (please consider joining and contributing to the maintainance). Given the active nature of the standard and the extensions they need to be updated when changes are made. To update the extensions, follow the step-by-step guide below.
 
 ### Step-by-Step
 1. Review changes (link TBD)
@@ -33,12 +33,18 @@ The roles for managing the IPT include:
 * IPT Node Manager - The data manager who publishes data, provides support to individual data managers on publishing, ensures community awareness.
 * IPT IT support - The support staff who help with technical issues related to the IPT (eg. updating IPT, moving backend around, etc.)
 
-## Common activities the OBIS-USA IPT Node Manager does for each dataset
+## OBIS-USA IPT Node Manager responsibilities
+Most of what the IPT manager does is contained in the Administration Dashboard of the IPT.
 
-* Register datasets with OBIS
-* Register datasets with GBIF
-* Register datasets with appropriate communities
-* Does other stuff
+* Manage user accounts including adding new users (four types of accounts) and periodically reviewing user account access to remove access for stale accounts
+* Adds associated organizations
+* Keeps the IPT settings up to date
+* Updates the GBIF Registration Options as needed
+* Updates the Darwin Core Types and Extensions as needed (there is a mailing list that GBIF hosts to alert IPT managers about updates)
+* Acts as the conduit between global data integration entities like OBIS and GBIF and data providers on any issues with datasets
+* Can register datasets with OBIS
+* Can register datasets with GBIF
+* Can register datasets with appropriate communities
 
 ## How does a data manager request reviews of their datasets?
 
