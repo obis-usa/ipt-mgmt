@@ -21,11 +21,20 @@ GBIF will automatically update the IPT to the most recent version. If this is no
 Darwin Core consists of a [core set of terms](https://dwc.tdwg.org/terms/) as well as a [set of extensions](https://rs.gbif.org/extensions.html) to augment the core. The Darwin Core standard and its extensions is maintained by [TDWG (the Taxonomic Databases Working Group)](https://www.tdwg.org/) which is a vibrant, active community (please consider joining and contributing to the maintainance). Given the active nature of the standard and the extensions they need to be updated when changes are made. To update the extensions, follow the step-by-step guide below.
 
 ### Step-by-Step
-1. Review changes (link TBD)
-2. Click **Update**
+1. Log into the IPT as an **Administrator**: https://ipt-obis.gbif.us/
+2. Browse to **Administration**: https://ipt-obis.gbif.us/admin/
+   <img width="628" height="197" alt="image" src="https://github.com/user-attachments/assets/b8364aec-5042-4c4d-b8c7-24f02a3c1ab7" />
+4. Click the **View** link in Darwin Core Types and Extensions. https://ipt-obis.gbif.us/admin/extensions.do
+   <img width="334" height="224" alt="image" src="https://github.com/user-attachments/assets/3af24ba8-0d07-41dc-a9c8-97885e83eea3" />
+1. Review if any Darwin Core types or extensions need to be updated.
+2. If they need to be updated, click **Update**.
 3. You will be prompted with ```You are about to update this extension to the latest version. Following the update, affected resources should be reviewed and republished. Do you still want to update?```
 4. Confirm
-5. If necessary, republish all data?
+5. Check all of the mappings to ensure everything is mapping to where it needs to be.
+
+Once updated, the page should say "All installed extensions use the latest version" as shown below:
+<img width="574" height="228" alt="image" src="https://github.com/user-attachments/assets/90f07b29-beff-471b-adf1-4c2a4258f550" />
+
 
 ## Defining roles for OBIS-USA IPT management
 
