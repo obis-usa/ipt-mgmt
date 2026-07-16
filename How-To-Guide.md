@@ -3,6 +3,13 @@
 ## Resources:
 * IPT Manual: https://ipt.gbif.org/manual/en/ipt/latest/
 
+## Contacts
+
+If all else fails, use the following help desks to ask questions:
+
+* helpdesk@gbif.org
+* helpdesk@obis.org
+
 ## Background on the OBIS-USA IPT Installation
 
 The OBIS-USA IPT was installed originally at the U.S. Geological Survey (USGS) under the National Biological Information Infrastructure (NBII) program and then the Science Analytics and Synthesis program. In 2022, the OBIS-USA IPT was moved to being hosted on GBIF infrastructure (along with the GBIF-US IPT) which is located in Copenhagen, Denmark.
