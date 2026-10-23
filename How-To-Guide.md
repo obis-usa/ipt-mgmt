@@ -2,6 +2,8 @@
 
 ## Resources:
 * IPT Manual: https://ipt.gbif.org/manual/en/ipt/latest/
+* GitHub Repository: https://github.com/gbif/ipt
+* OBIS-USA IPT: https://ipt-obis.gbif.us/
 
 ## Contacts
 
@@ -12,7 +14,9 @@ If all else fails, use the following help desks to ask questions:
 
 ## Background on the OBIS-USA IPT Installation
 
-The OBIS-USA IPT was installed originally at the U.S. Geological Survey (USGS) under the National Biological Information Infrastructure (NBII) program and then the Science Analytics and Synthesis program. In 2022, the OBIS-USA IPT was moved to being hosted on GBIF infrastructure (along with the GBIF-US IPT) which is located in Copenhagen, Denmark.
+The [Integrated Publishing Toolkit (IPT)](https://github.com/gbif/ipt) is a free, open source software tool provided by the Global Biodiversity Information Facility (GBIF) and used to publish and share biodiversity datasets through the GBIF network. The IPT can also be configured with a DataCite account in order to assign DOIs to datasets, thus transforming it into a data repository.
+
+The [OBIS-USA IPT](https://ipt-obis.gbif.us/) was installed originally at the U.S. Geological Survey (USGS) under the National Biological Information Infrastructure (NBII) program and then the Science Analytics and Synthesis program. In 2022, the OBIS-USA IPT was moved to being hosted on GBIF infrastructure (along with the GBIF-US IPT) which is located in Copenhagen, Denmark.
 
 ## Updating the OBIS-USA IPT
 
@@ -50,7 +54,8 @@ The roles for managing the IPT include:
 * IPT IT support - The support staff who help with technical issues related to the IPT (eg. updating IPT, moving backend around, etc.)
 
 ## OBIS-USA IPT Node Manager responsibilities
-Most of what the IPT manager does is contained in the Administration Dashboard of the IPT.
+Most of what the IPT manager does is contained in the Administration Dashboard of the IPT. The node manager should be aware of updates to the IPT software by joining 
+the GBIF IPT Mailing list (https://lists.gbif.org/mailman/listinfo/ipt/) and following the IPT GitHub repository (https://github.com/gbif/ipt). 
 
 * Manage user accounts including adding new users (four types of accounts) and periodically reviewing user account access to remove access for stale accounts
 * Adds associated organizations
